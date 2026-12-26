@@ -24,6 +24,6 @@ test("TechStore links to the current v2 repository", () => assert.equal(context.
 test("contact endpoint preserved and both JS files loaded deferred", () => {
   const html = fs.readFileSync(path.join(root,"index.html"),"utf8");
   assert.match(html,/action="https:\/\/formspree\.io\/f\/mljjqbvw"/);
-  assert.match(html,/<script src="projects\.js" defer>/);
-  assert.match(html,/<script src="script\.js" defer>/);
+  assert.match(html,/<script src="projects\.js(?:\?v=[^"]+)?" defer>/);
+  assert.match(html,/<script src="script\.js(?:\?v=[^"]+)?" defer>/);
 });
