@@ -56,6 +56,14 @@ updateBackToTop();
 
 const portfolioProjects = [
     {
+    id: 14,
+    title: "Northstar — Order Management Dashboard",
+    description: "An interactive e-commerce dashboard featuring order management, advanced filtering, revenue visualization, and CSV export.",
+    github: "https://github.com/lilysadatrasoul/northstar-order-dashboard",
+    demo: "https://lilysadatrasoul.github.io/northstar-order-dashboard/",
+    image: "images/northstar-preview.png"
+    },
+    {
         id: 4,
         title: "Luma Interior Studio",
         description: "A responsive interior design website with interactive navigation and a functional contact form.",
