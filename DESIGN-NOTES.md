@@ -6,7 +6,7 @@ A redesign of the published static portfolio; HTML, CSS and JavaScript are separ
 
 - **Hierarchy:** editorial headline, clear primary action, and a featured real project.
 - **White space:** measured section padding, compact toolbar, no repetitive rounded cards.
-- **Independent identity:** warm paper, deep ink, blue accents, DM Sans with semibold headings and regular body text, plus the original burgundy lily beside the wordmark; original project screenshots.
+- **Independent identity:** warm paper, deep ink, blue accents, DM Sans with medium-weight (500) headings and regular body text, plus the original burgundy lily beside the wordmark; original project screenshots.
 - **Microinteractions:** restrained hover/focus feedback, navigation disclosure and native project dialog.
 - **UI states:** category/search combinations, count, empty state and reset; contact sending, success and failure states.
 - **Design system:** shared CSS variables, type, button and color rules.
