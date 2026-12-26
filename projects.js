@@ -1,7 +1,7 @@
 /*
  * Portfolio data. Add a new project here, with its own screenshot,
  * category, description, features, and real public links.
- * The Tech Store entry is intentionally kept at its existing version.
+ * TechStore v2 points to the current modular React storefront.
  */
 const portfolioProjects = [
   {
@@ -46,14 +46,15 @@ const portfolioProjects = [
   },
   {
     id: 1,
-    title: "Tech Store",
+    title: "TechStore v2",
     category: "commerce",
     type: "E-commerce · Storefront",
-    description: "An interactive e-commerce frontend demo featuring product filtering, a shopping cart, and dark mode.",
-    features: ["Product filtering", "Interactive shopping cart", "Dark mode"],
-    technologies: [],
-    github: "https://github.com/lilysadatrasoul/shop-app",
-    image: "images/tech-store-preview.png",
-    width: 1332, height: 563
+    description: "A responsive React storefront with an espresso-and-copper identity, product search and filters, saved favorites, and an interactive shopping bag.",
+    features: ["Product search and category filters", "Shopping bag and demo checkout", "Saved favorites and dark mode"],
+    technologies: ["React", "Vite", "CSS", "JavaScript"],
+    github: "https://github.com/lilysadatrasoul/techstore-v2",
+    demo: "https://lilysadatrasoul.github.io/techstore-v2/",
+    image: "images/techstore-v2-preview.jpg",
+    width: 1348, height: 926
   }
 ];

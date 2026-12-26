@@ -13,14 +13,14 @@ const ids = result => Array.from(result, p => p.id);
 test("all four original projects are retained", () => assert.deepEqual(ids(context.filter(context.projects, "all", "")), [14,4,5,1]));
 test("category filter", () => assert.deepEqual(ids(context.filter(context.projects, "websites", "")), [4,5]));
 test("category and search combine", () => assert.deepEqual(ids(context.filter(context.projects, "dashboards", "CSV")), [14]));
-test("search is case-insensitive and trims whitespace", () => assert.deepEqual(ids(context.filter(context.projects, "all", "  REACT  ")), []));
+test("search is case-insensitive and trims whitespace", () => assert.deepEqual(ids(context.filter(context.projects, "all", "  REACT  ")), [1]));
 test("search includes project features", () => assert.deepEqual(ids(context.filter(context.projects, "all", " dark mode ")), [1]));
 test("empty result", () => assert.equal(context.filter(context.projects, "commerce", "northstar").length, 0));
 test("all images exist and IDs are unique", () => {
   assert.equal(new Set(ids(context.projects)).size, context.projects.length);
   context.projects.forEach(p => assert.ok(fs.existsSync(path.join(root, p.image))));
 });
-test("previous Tech Store link unchanged", () => assert.equal(context.projects.find(p => p.id === 1).github,"https://github.com/lilysadatrasoul/shop-app"));
+test("TechStore links to the current v2 repository", () => assert.equal(context.projects.find(p => p.id === 1).github,"https://github.com/lilysadatrasoul/techstore-v2"));
 test("contact endpoint preserved and both JS files loaded deferred", () => {
   const html = fs.readFileSync(path.join(root,"index.html"),"utf8");
   assert.match(html,/action="https:\/\/formspree\.io\/f\/mljjqbvw"/);
