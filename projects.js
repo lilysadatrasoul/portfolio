@@ -46,7 +46,7 @@ const portfolioProjects = [
   },
   {
     id: 1,
-    title: "TechStore v2",
+    title: "TechStore — React Storefront",
     category: "commerce",
     type: "E-commerce · Storefront",
     description: "A responsive React storefront with an espresso-and-copper identity, product search and filters, saved favorites, and an interactive shopping bag.",
